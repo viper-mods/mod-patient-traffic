@@ -1,0 +1,7 @@
+# What the VIper marketplace needs to know about this mod. The version is the one in Cargo.toml.
+id = "patient-traffic"
+dll = "viper_patient_traffic.dll"
+name = "Patient Traffic"
+description = "AI traffic waits behind your stopped car the way it waits behind other AI cars: at red lights, stop signs and in jams, the cars queued behind you stay in line instead of overtaking you or nudging into your bumper, and move off about a second after you do. A Patience setting (30 s to no limit) lets them go around a car left standing in a lane. Players' cars and mission cars are never touched. Off until you switch it on in the mod menu."
+license = "GPL-3.0-or-later"
+abi = 2
